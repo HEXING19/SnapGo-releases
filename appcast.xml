@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>SnapGo</title>
         <item>
+            <title>1.1.13</title>
+            <pubDate>Thu, 12 Nov 2026 20:02:08 +0800</pubDate>
+            <link>https://github.com/HEXING19/SnapGo-releases/releases/tag/v1.1.13</link>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.1.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# SnapGo 1.1.13
+
+- 新增序号标注工具。点击截图可连续放置编号，支持拖动、调整颜色和大小，以及手动指定下一号。
+- 放置前，虚线圆圈和半透明数字会随鼠标移动。点击后生成白底实线标注，切换浅色或深色主题时，标注与导出颜色保持一致。
+- 优化文字输入与标注编辑体验，包括中文输入法、多行文字，以及矩形标注的移动和缩放。
+
+适用于 macOS 14 或更新版本，支持 Apple Silicon 和 Intel。应用采用 ad-hoc 签名，未进行 Apple 公证。
+]]></description>
+            <enclosure url="https://github.com/HEXING19/SnapGo-releases/releases/download/v1.1.13/SnapGo-1.1.13.zip" length="3985564" type="application/octet-stream" sparkle:edSignature="LRAyUKu9QlzqKNYEJlvPi0HWWMk32MzVRENWA/3rVboWYGDNWLhQV5ThjItgaGBHI8CbisY49sB4qXnGWwTrAQ=="/>
+        </item>
+        <item>
             <title>1.1.12</title>
             <pubDate>Sun, 18 Oct 2026 16:47:12 +0800</pubDate>
             <sparkle:version>16</sparkle:version>
@@ -21,7 +38,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 Universal 2，支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本。当前使用 ad-hoc 临时签名，未进行 Apple 公证。首次安装可能需要在“系统设置 → 隐私与安全性”中允许打开。
 ]]></description>
-            <enclosure url="https://github.com/HEXING19/SnapGo-releases/releases/download/v1.1.12/SnapGo-1.1.12.zip" length="3955751" type="application/octet-stream" sparkle:edSignature="zDw33hF22CavnZCcVYRbkVRhdmazAGD7J07GEtOt4w0+bUCfrBdbazUS/eeRFO+ujH/nKLMnM25werR6Ehv3Cw=="></enclosure>
+            <enclosure url="https://github.com/HEXING19/SnapGo-releases/releases/download/v1.1.12/SnapGo-1.1.12.zip" length="3955751" type="application/octet-stream" sparkle:edSignature="zDw33hF22CavnZCcVYRbkVRhdmazAGD7J07GEtOt4w0+bUCfrBdbazUS/eeRFO+ujH/nKLMnM25werR6Ehv3Cw=="/>
         </item>
         <item>
             <title>1.1.11</title>
@@ -40,7 +57,7 @@ Universal 2，支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本�
 
 当前使用 ad-hoc 临时签名，未进行 Apple 公证。首次安装可能需要在“系统设置 → 隐私与安全性”中允许打开。第三方输入法、复杂截图与屏幕底边长文本等场景仍需进一步实机验证。
 ]]></description>
-            <enclosure url="https://github.com/HEXING19/SnapGo-releases/releases/download/v1.1.11/SnapGo-1.1.11.zip" length="3955132" type="application/octet-stream" sparkle:edSignature="TcYEmvVmgIrDTQMgc6ow9xvr4Io5sUjPaNYdR9A2rXurVqk0KgMuCB02JiKBOPy7jQoRX+DiRlAkHXGu0+G5Bg=="></enclosure>
+            <enclosure url="https://github.com/HEXING19/SnapGo-releases/releases/download/v1.1.11/SnapGo-1.1.11.zip" length="3955132" type="application/octet-stream" sparkle:edSignature="TcYEmvVmgIrDTQMgc6ow9xvr4Io5sUjPaNYdR9A2rXurVqk0KgMuCB02JiKBOPy7jQoRX+DiRlAkHXGu0+G5Bg=="/>
         </item>
         <item>
             <title>1.1.10</title>
@@ -261,6 +278,6 @@ Universal 2，支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本�
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 1ROtsEwQ2xMyZmy+xYBR9xx1IdS7QDYPZspgvKfZPedUsPDhn0mUkEtAvclacqkFXFlVEp2WaSS0CoWeSWZyCA==
-length: 18506
+edSignature: J3TtTeZf4X8MfvfYmZVh5AK7oY/pwtaZALibOmedUIAzKagEhQW3m3/WhgRhkpY6sjwJWGr5EfoaXOizAntQAA==
+length: 19835
 -->
