@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>SnapGo</title>
         <item>
+            <title>1.1.14</title>
+            <pubDate>Sat, 19 Dec 2026 23:54:46 +0800</pubDate>
+            <link>https://github.com/HEXING19/SnapGo-releases/releases/tag/v1.1.14</link>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.1.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# SnapGo 1.1.14
+
+- 支持连续文字标注。点空白处只完成当前文字，文字工具保持选中，再点下一处即可继续输入。也可以按 ⌘Return 完成当前文字。
+- 文字工具下单击已有文字即可修改，拖动输入框边框可以移动文字。修改旧文字的样式不会影响下一条新标注。
+- 未输入文字时，按 T 切换到文字工具，按 V 返回选择工具。输入时按 Esc 取消当前编辑，再按 Esc 可退出文字工具。
+
+适用于 macOS 14 或更新版本，支持 Apple Silicon 和 Intel。应用采用 ad-hoc 签名，未进行 Apple 公证。
+]]></description>
+            <enclosure url="https://github.com/HEXING19/SnapGo-releases/releases/download/v1.1.14/SnapGo-1.1.14.zip" length="4004857" type="application/octet-stream" sparkle:edSignature="v/CQPIRrpXHKESquHLjjngg22N3G2ZXD62ksRwDHi2qnEH4+1+Cd4WAKFpLyaXZr3PvxQnmtnZavOU2Loc8sCw=="/>
+        </item>
+        <item>
             <title>1.1.13</title>
             <pubDate>Thu, 12 Nov 2026 20:02:08 +0800</pubDate>
             <link>https://github.com/HEXING19/SnapGo-releases/releases/tag/v1.1.13</link>
@@ -278,6 +295,6 @@ Universal 2，支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本�
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: J3TtTeZf4X8MfvfYmZVh5AK7oY/pwtaZALibOmedUIAzKagEhQW3m3/WhgRhkpY6sjwJWGr5EfoaXOizAntQAA==
-length: 19835
+edSignature: qvXPvMFRNb6btXJxVpcF3K+zUKH9lhoMNh5TiwcBbJ8XSs/8kmvpgtMhr0g3uIGaB4SdCA82Lf+C/+ScHprKDQ==
+length: 21234
 -->
