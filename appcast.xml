@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>SnapGo</title>
         <item>
+            <title>1.1.15</title>
+            <pubDate>Thu, 24 Dec 2026 10:47:46 +0800</pubDate>
+            <link>https://github.com/HEXING19/SnapGo-releases/releases/tag/v1.1.15</link>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.1.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# SnapGo 1.1.15
+
+- 修复偏好设置「更新」页中第一张自动更新卡片下方留白过多的问题。两个选项现在等高，开关垂直居中。
+- 调整左右栏宽度，英文界面的自动下载与安装选项可以完整显示在一行。
+
+适用于 macOS 14 或更新版本，支持 Apple Silicon 和 Intel。应用采用 ad-hoc 签名，未进行 Apple 公证。
+]]></description>
+            <enclosure url="https://github.com/HEXING19/SnapGo-releases/releases/download/v1.1.15/SnapGo-1.1.15.zip" length="4005612" type="application/octet-stream" sparkle:edSignature="IWcoRl6CQo2xzGl0uHXoIR076rJu64XddwUudRqkiEjTZrKBfZo/4ug/41//ilEtDmDsBmkIvT5PIVE2BpXhBA=="/>
+        </item>
+        <item>
             <title>1.1.14</title>
             <pubDate>Sat, 19 Dec 2026 23:54:46 +0800</pubDate>
             <link>https://github.com/HEXING19/SnapGo-releases/releases/tag/v1.1.14</link>
@@ -295,6 +311,6 @@ Universal 2，支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本�
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: qvXPvMFRNb6btXJxVpcF3K+zUKH9lhoMNh5TiwcBbJ8XSs/8kmvpgtMhr0g3uIGaB4SdCA82Lf+C/+ScHprKDQ==
-length: 21234
+edSignature: J9qO1OU6H/ISrG2OOPcyTup446WRdzgnM+tnK1e7sYdJx3gBghD+X3iy0dCBp4Tkmdaj+t0z9fnCgtI60FeZAQ==
+length: 22399
 -->
