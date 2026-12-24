@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>SnapGo</title>
         <item>
+            <title>1.1.16</title>
+            <pubDate>Thu, 24 Dec 2026 15:49:31 +0800</pubDate>
+            <link>https://github.com/HEXING19/SnapGo-releases/releases/tag/v1.1.16</link>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.1.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# SnapGo 1.1.16
+
+- 修复多屏截图时切换屏幕后需要多点一次的问题。鼠标移到哪块屏幕，就能直接按下拖动框选，快速跨屏也能从第一次按下的位置开始截图。
+- 误点或拖出的选区太小时，可直接移到任意屏幕重新框选。
+
+适用于 macOS 14 或更新版本，支持 Apple Silicon 和 Intel。应用采用 ad-hoc 签名，未进行 Apple 公证。
+]]></description>
+            <enclosure url="https://github.com/HEXING19/SnapGo-releases/releases/download/v1.1.16/SnapGo-1.1.16.zip" length="4007880" type="application/octet-stream" sparkle:edSignature="H5INEWLYBwquqJbJy8zKGErkOQYmvoayRDu8vNTRAh1QYM01ngr/G6svQzFkhU7106cDCxegfKT4XpzWixb3Dg=="/>
+        </item>
+        <item>
             <title>1.1.15</title>
             <pubDate>Thu, 24 Dec 2026 10:47:46 +0800</pubDate>
             <link>https://github.com/HEXING19/SnapGo-releases/releases/tag/v1.1.15</link>
@@ -311,6 +327,6 @@ Universal 2，支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本�
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: J9qO1OU6H/ISrG2OOPcyTup446WRdzgnM+tnK1e7sYdJx3gBghD+X3iy0dCBp4Tkmdaj+t0z9fnCgtI60FeZAQ==
-length: 22399
+edSignature: ojeK8+0jR6gXbUEhkAAnZZOvcYgn9+TfCrccpfM06jkp61I7cMmpeLcSaHTP9tTfTL4AbftcnysSDvzu2/1eAw==
+length: 23591
 -->
